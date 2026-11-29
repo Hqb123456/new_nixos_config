@@ -42,13 +42,6 @@
 			qt6.qtwayland
 			zsh-syntax-highlighting # zsh 插件：语法高亮
 			wechat
-			(bilibili.overrideAttrs {
-			 version = "1.19.0-3";
-			 src = fetchurl {
-			 url = "https://gh-proxy.org/https://github.com/msojocs/bilibili-linux/releases/download/v1.19.0-3/io.github.msojocs.bilibili_1.19.0-3_amd64.deb";
-			 hash = "sha256-ydDcF6SMZLT8TatR/WkGbhKwXPlo/CGChKYwMcHqCoE=";
-			 };
-			 })
 	];
 
 	programs.zsh={
