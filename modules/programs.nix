@@ -20,48 +20,48 @@
   programs.firefox.enable = true;
 
   programs.pay-respects = {
-    enable = true;
-    alias = "fcm";
+	  enable = true;
+	  alias = "fcm";
   };
 
   programs.nix-ld = {
-    enable = true;
+	  enable = true;
   };
 
   programs.appimage = {
-    enable = true;
-    binfmt = true;
+	  enable = true;
+	  binfmt = true;
 
-    package = pkgs.appimage-run.override {
-      extraPkgs = pkgs: with pkgs; [
-        libepoxy
-        libGL
-        libxkbcommon
-        vulkan-loader
-      ];
-    };
+	  package = pkgs.appimage-run.override {
+		  extraPkgs = pkgs: with pkgs; [
+			  libepoxy
+				  libGL
+				  libxkbcommon
+				  vulkan-loader
+		  ];
+	  };
   };
 
   nixpkgs.config = {
-    allowUnfree = true;
+	  allowUnfree = true;
   };
 
   programs.niri = {
-    enable = true;
+	  enable = true;
   };
 
   programs.hyprland = {
-    enable = true;
+	  enable = true;
   };
 
   programs.nh = {
-    enable = true;
-    flake="/home/shorin/nixos/";
+	  enable = true;
+	  flake="/home/shorin/nixos/";
   };
 
   programs.zsh = {
-    enable = true;
+	  enable = true;
   };
-  
+
 }
 
