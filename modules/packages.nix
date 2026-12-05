@@ -36,5 +36,6 @@
 			xprop
 			xwininfo
 			virt-viewer
+			restic
 			];
 }
