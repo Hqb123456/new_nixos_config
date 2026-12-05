@@ -11,6 +11,7 @@
 
 # 安装软件包
 	home.packages = with pkgs; [
+		poppler
 			opencode-desktop
 			vscode
 			onlyoffice-desktopeditors
