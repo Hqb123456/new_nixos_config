@@ -48,7 +48,10 @@
 		enableCompletion = true;
 		autosuggestion.enable = true;
 		syntaxHighlighting.enable = true;
-
+		shellAliases = {
+			ff="fastfetch";
+			neomacs="WGPU_BACKEND=vulkan neomacs --init-directory /home/shorin/.emacs.d.bak";
+		};
 		oh-my-zsh = {
 			enable = true;
 			plugins = [ "sudo" "git" "z" "extract" "fzf" "docker" "colored-man-pages" "history-substring-search" "web-search" "aliases" "copypath" "dirhistory" "zsh-navigation-tools"]; # 按需添加插件

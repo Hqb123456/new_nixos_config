@@ -34,6 +34,7 @@
       url = "github:metasequoiaime/msime";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    bennu.url = "github:nsjsv/Bennu";
   };
 
   outputs = {
@@ -45,8 +46,9 @@
     kwin-effects-better-blur-dx,
     msime,
     umbriel,
+    bennu,
     ...
-  }:
+  }@inputs: # <--- 1. 加上 @inputs
     let
       lib = nixpkgs-unstable.lib;
     in
@@ -61,6 +63,8 @@
             caelestia-shell
             kwin-effects-better-blur-dx
             umbriel
+	    bennu
+	    inputs
           ;
         };
 

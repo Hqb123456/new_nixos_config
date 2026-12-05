@@ -19,6 +19,7 @@
 		./modules/virtualisation.nix
     ./modules/security.nix
     ./modules/umbriel.nix
+./modules/bennu.nix
   ];
 
 	system.stateVersion = "26.05";

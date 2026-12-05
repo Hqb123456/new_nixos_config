@@ -24,7 +24,22 @@
 
 	environment.variables = {
 		QT_QPA_PLATFORM_PLUGIN_PATH = "${pkgs.qt6.qtbase.outPath}/lib/qt-6/plugins";
+    EDITOR = "vim";
+    VISUAL = "vim";
 	};
+
+  xdg.mime = {
+    enable = true;
+    defaultApplications = {
+      # 文件夹默认用 Bennu 打开
+      "inode/directory" = [ "bennu.desktop" ];
+
+      # 常见文本类型默认用 Vim 打开（需确保存在对应 .desktop 文件）
+      "text/plain" = [ "vim.desktop" ];
+      "text/x-markdown" = [ "vim.desktop" ];
+      "application/json" = [ "vim.desktop" ];
+    };
+};
 
 	i18n.defaultLocale = "zh_CN.UTF-8";
 
