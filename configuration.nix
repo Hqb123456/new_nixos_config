@@ -18,7 +18,8 @@
 		./modules/test.nix
 		./modules/virtualisation.nix
     ./modules/security.nix
-];
+    ./modules/umbriel.nix
+  ];
 
 	system.stateVersion = "26.05";
 }

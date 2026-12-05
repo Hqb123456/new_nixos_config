@@ -3,7 +3,7 @@
   inputs = {
     # nixpkgs：继续使用清华镜像
     nixpkgs-unstable.url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixpkgs-unstable&shallow=1";
-
+    umbriel.url = "github:noctalia-dev/umbriel";
     # Home Manager
     home-manager = {
       url = "git+https://github.com/nix-community/home-manager.git?ref=master&shallow=1";
@@ -44,6 +44,7 @@
     caelestia-shell,
     kwin-effects-better-blur-dx,
     msime,
+    umbriel,
     ...
   }:
     let
@@ -59,7 +60,8 @@
             noctalia
             caelestia-shell
             kwin-effects-better-blur-dx
-            ;
+            umbriel
+          ;
         };
 
         modules = [
@@ -90,4 +92,3 @@
       };
     };
 }
-
