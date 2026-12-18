@@ -2,6 +2,7 @@
 
 {
 	environment.systemPackages = with pkgs; [
+		zip unzip
 			nix-index
 			winboat
 			nvd
@@ -9,6 +10,7 @@
 			brightnessctl
 			playerctl
 			chromium
+		emacs-pgtk
 			vim
 			wget
 			curl
